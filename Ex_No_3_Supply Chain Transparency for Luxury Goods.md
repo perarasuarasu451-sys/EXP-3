@@ -65,4 +65,5 @@ Helps prevent counterfeit luxury goods.
 Teaches real-world supply chain use cases.
 
 # RESULT : 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/88751f8b-b8e1-4f4b-8fdb-2bcd50d866e3" />
 
